@@ -26,12 +26,6 @@ To run the project in your local environment, follow these steps: ⬇️
 - NodeJs.
 - Database (`MongoDB`) Free Cluster.
 
-## 2️⃣ Create .env file:
-
-Create a .env file to store your credentials:
-
-- `MONGODB_URI=mongodb+srv://<username>:<password>@clusterName.xxxxxxx.mongodb.net/doctor-appointment`
-
 ## 3️⃣ Download npm packages and Vite tool:
 
 - For the backend side follow these steps: ⬇️
